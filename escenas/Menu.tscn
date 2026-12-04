@@ -16,7 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://db3dmf6t0cxn6" path="res://Assets/Sonidos/ui_mover.wav" id="14_erxh5"]
 [ext_resource type="AudioStream" uid="uid://bgr28ig8hjdge" path="res://Assets/Sonidos/ui_confirmar.wav" id="15_k4qh2"]
 [ext_resource type="Texture2D" uid="uid://bcpfg21fftiik" path="res://Assets/UI/PanelTutorial/fondo_panel_vacio.png" id="16_puxgm"]
-[ext_resource type="Script" uid="uid://chifrwgst0746" path="res://escenas/PanelComoJugar.gd" id="16_vu06q"]
+[ext_resource type="Script" uid="uid://chifrwgst0746" path="res://scripts/PanelComoJugar.gd" id="16_vu06q"]
 [ext_resource type="Texture2D" uid="uid://cxmf6o8u8hlkn" path="res://Assets/UI/PanelTutorial/botones/fondo_boton_arriba.png" id="17_cbkhp"]
 [ext_resource type="Texture2D" uid="uid://drkd2nte8ss00" path="res://Assets/UI/PanelTutorial/contornos/contorno_botones_arriba.png" id="18_vu06q"]
 [ext_resource type="Texture2D" uid="uid://bvoa75kgj0uds" path="res://Assets/UI/PanelTutorial/botones/boton_cerrar.png" id="19_lqqdu"]
@@ -43,6 +43,7 @@
 [ext_resource type="Texture2D" uid="uid://b8t4vlm1myv5n" path="res://Assets/UI/PanelTutorial/referencias/02_completar_misiones.png" id="41_0argx"]
 [ext_resource type="Texture2D" uid="uid://do6mcm5nd27mh" path="res://Assets/UI/PanelTutorial/referencias/03_aprueba_el_examen.png" id="42_t3yds"]
 [ext_resource type="Texture2D" uid="uid://dien5wrxp6wnb" path="res://Assets/UI/PanelTutorial/contornos/Separador dorado con libro abierto.png" id="43_ros4d"]
+[ext_resource type="PackedScene" path="res://escenas/Opciones.tscn" id="opciones"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_45ur0"]
 shader = ExtResource("2_0lotp")
@@ -1317,6 +1318,9 @@ metadata/_edit_use_anchors_ = true
 position = Vector2(260, 143)
 scale = Vector2(0.1314917, 0.1301105)
 texture = ExtResource("43_ros4d")
+
+[node name="Opciones" parent="." unique_id=695039597 instance=ExtResource("opciones")]
+visible = false
 
 [connection signal="pressed" from="ContenedorBotones/BotonJugar" to="." method="_on_boton_jugar_pressed"]
 [connection signal="pressed" from="ContenedorBotones/BotonComoJugar" to="." method="_on_boton_como_jugar_pressed"]

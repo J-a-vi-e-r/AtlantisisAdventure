@@ -790,7 +790,9 @@ texture = ExtResource("16_8a8e8")
 expand_mode = 1
 
 [node name="SonidoHover" type="AudioStreamPlayer2D" parent="." unique_id=870686461]
+bus = &"Efectos"
 stream = ExtResource("17_xmijp")
 
 [node name="SonidoClick" type="AudioStreamPlayer2D" parent="." unique_id=992195335]
+bus = &"Efectos"
 stream = ExtResource("18_wx0ys")

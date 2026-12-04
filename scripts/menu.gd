@@ -60,6 +60,7 @@ func _on_boton_como_jugar_pressed():
 func _on_boton_opciones_pressed():
 	if sonido_click:
 		sonido_click.play()
+	$Opciones.abrir()
 
 
 func _on_boton_salir_pressed():
